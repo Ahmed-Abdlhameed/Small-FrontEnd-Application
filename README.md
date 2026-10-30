@@ -13,9 +13,9 @@ This repository contains a collection of small Frontend applications i've create
    - [MANA Button](#mana-button)
    - [Toggle Switch Button](#toggle-switch-button)
    - [WhatsApp Download Button](#whatsapp-download-button)
-2. [How to Use](#how-to-use)
-3. [Contributions](#contributions)
-4. [License](#license)
+2. [Getting Started (How to Use)](#getting-started-how-to-use)
+3. [Contributions (Adding Your Own Applications)](#contributions-adding-your-own-applications)
+4. [License & Author](#license--author)
 
 ---
 
@@ -53,7 +53,7 @@ This repository contains a collection of small Frontend applications i've create
 
 ---
 
-## How to Use
+## Getting Started (How to Use)
 
 1. Navigate to the application folder to review the code.
 2. Experiment the code to review the output of the application yourself.
@@ -61,12 +61,12 @@ This repository contains a collection of small Frontend applications i've create
 
 ---
 
-## Contributions
+## Contributions (Adding Your Own Applications)
 
 Feel free to fork the repository and contribute by adding more applications or improving the existing ones. Pull requests are welcomed!
 
 ---
 
-## License
+## License & Author
 
-This repository is for personal documentation purposes. Feel free to use or distribute its content as you wish.
+This repository is for personal documentation purposes. Feel free to use or distribute its content as you wish. Built by **Ahmed Abdelhameed**. Find me on [GitHub](https://github.com/Ahmed-Abdlhameed).
