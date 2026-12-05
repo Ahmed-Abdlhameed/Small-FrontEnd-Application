@@ -1,4 +1,4 @@
-# Small-FrontEnd-application
+# Small-FrontEnd-Application
 
 This repository contains a collection of small FrontEnd applications i've created to better enhance my understanding of the basic web development languages: HTML, CSS & JS languages and how they work together.
 
