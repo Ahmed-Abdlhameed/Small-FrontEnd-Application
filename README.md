@@ -57,7 +57,7 @@ This repository contains a collection of small FrontEnd applications i've create
 
 1. Navigate to the application folder to review the code.
 2. Experiment the code to review the output of the application yourself.
-3. You can simply view the live output of the application by visiting the Codepen preview link at the README file.
+3. You can simply view the live output of the application by visiting the CodePen preview link at the README file.
 
 ---
 
