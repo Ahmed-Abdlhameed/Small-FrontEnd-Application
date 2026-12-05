@@ -2,8 +2,6 @@
 
 This repository contains a collection of small FrontEnd applications i've created to better enhance my understanding of the basic web development languages: HTML, CSS & JS languages and how they work together.
 
----
-
 ## Table of Contents
 
 1. [Applications](#applications)
@@ -16,8 +14,6 @@ This repository contains a collection of small FrontEnd applications i've create
 2. [Getting Started (How to Use)](#getting-started-how-to-use)
 3. [Contributions (Adding Your Own Applications)](#contributions-adding-your-own-applications)
 4. [License & Author](#license--author)
-
----
 
 ## Applications
 
@@ -51,21 +47,15 @@ This repository contains a collection of small FrontEnd applications i've create
 - **[Application Files](WhatsApp%20Download%20Button)**
 - **[Live Preview](https://codepen.io/Ahmed-Abdelhameed/full/dPYeGxP)**
 
----
-
 ## Getting Started (How to Use)
 
 1. Navigate to the application folder to review the code.
 2. Experiment the code to review the output of the application yourself.
 3. You can simply view the live output of the application by visiting the CodePen preview link at the README file.
 
----
-
 ## Contributions (Adding Your Own Applications)
 
 Feel free to fork the repository and contribute by adding more applications or improving the existing ones. Pull requests are welcomed!
-
----
 
 ## License & Author
 
